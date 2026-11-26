@@ -20,6 +20,9 @@ lokalnie i mieć do nich zwykły tekstowy zapis.
 6. Przy ponownym uruchomieniu program wczytuje wszystkie zapisane notatki
    z pliku `notatki.md`.
 
+Wpis ma postać nagłówka `## RRRR-MM-DD GG:MM — Tytuł`, po którym znajduje
+się treść notatki. Najnowszy wpis jest pierwszy. Plik jest zapisany jako UTF-8.
+
 ## Czego nie robi
 
 - Nie edytuje i nie usuwa zapisanych notatek.
